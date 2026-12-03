@@ -185,6 +185,26 @@ body {
   font-weight: 700;
 }
 
+/* ---------- Hero image (keyword-alt hero, reuses OG asset) ---------- */
+.hero-img {
+  display: block;
+  width: 100%;
+  max-width: 960px;
+  height: auto;
+  margin: 24px auto 0;
+  border-radius: 12px;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
+  aspect-ratio: 1200 / 630;
+  background: var(--pv-amber-soft);
+}
+@media (max-width: 700px) {
+  .hero-img {
+    margin-top: 16px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
 /* ---------- Grid ---------- */
 .grid {
   display: grid;

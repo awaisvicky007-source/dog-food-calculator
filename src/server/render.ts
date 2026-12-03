@@ -122,7 +122,7 @@ function schema(origin: string, path: string) {
     publisher: { '@id': ORG_ID },
     isPartOf: { '@id': SITE_ID },
     datePublished: '2026-11-04',
-    dateModified: '2026-11-07',
+    dateModified: '2026-12-03',
     screenshot: { '@type': 'ImageObject', url: OG_IMAGE_URL, caption: OG_IMAGE_CAPTION },
     featureList: [
       'Daily calorie estimate in kcal (RER × life-stage multiplier per Merck)',
@@ -245,8 +245,9 @@ ${o.cssUrl ? `<link rel="stylesheet" href="${esc(o.cssUrl)}">` : ''}
       </a>
     </div>
     <h1>${esc(h1)}</h1>
-    <p class="lead">Daily calories (kcal), cups, grams, meals, treats and water for your dog — with every step shown. Free. No sign-up. Your details stay on your device.</p>
+    <p class="lead">Free dog food calculator and dog calorie calculator: daily kcal, cups, grams, meals, treats and water for your dog — with every step shown. No sign-up. Your details stay on your device.</p>
     <ul class="pills"><li>No account</li><li>Show-the-math</li><li>Veterinary &amp; government sources only</li></ul>
+    <img class="hero-img" src="${OG_IMAGE_URL}" alt="PawVortex dog food calculator showing daily calories, cups, and meals for a dog" width="1200" height="630" loading="eager" fetchpriority="high">
   </div>
 </header>
 
@@ -433,6 +434,11 @@ ${o.cssUrl ? `<link rel="stylesheet" href="${esc(o.cssUrl)}">` : ''}
     <li><a href="${BLOG_SUPPLIES}">Best puppy food and feeding supplies 2026</a> — bowls, slow feeders and portion-control tools for new puppy parents.</li>
     <li><a href="${BLOG_NUTRITION}">The complete dog nutrition guide 2026</a> — a broader overview of food choices, supplements and feeding routines.</li>
   </ul>
+</section>
+
+<section class="content card" aria-labelledby="bottom-line-h">
+  <h2 id="bottom-line-h">The bottom line</h2>
+  <p>The <strong>dog food calculator</strong> gives you a starting daily calorie target, not a fixed prescription. Begin with the package feeding instructions or the amount shown above, weigh your dog every few weeks, and adjust the portion up or down until your dog maintains an ideal body condition score. If your dog has a medical condition, is on a weight-loss plan, or eats a homemade or raw diet, confirm the calorie target with your veterinarian before changing portions.</p>
 </section>
 </main>
 
