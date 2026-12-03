@@ -247,7 +247,6 @@ ${o.cssUrl ? `<link rel="stylesheet" href="${esc(o.cssUrl)}">` : ''}
     <h1>${esc(h1)}</h1>
     <p class="lead">Free dog food calculator and dog calorie calculator: daily kcal, cups, grams, meals, treats and water for your dog — with every step shown. No sign-up. Your details stay on your device.</p>
     <ul class="pills"><li>No account</li><li>Show-the-math</li><li>Veterinary &amp; government sources only</li></ul>
-    <img class="hero-img" src="${OG_IMAGE_URL}" alt="PawVortex dog food calculator showing daily calories, cups, and meals for a dog" width="1200" height="630" loading="eager" fetchpriority="high">
   </div>
 </header>
 
@@ -331,6 +330,11 @@ ${o.cssUrl ? `<link rel="stylesheet" href="${esc(o.cssUrl)}">` : ''}
 
 <section id="results" class="card results" aria-live="polite" hidden></section>
 <section id="compare" class="card" hidden></section>
+
+<figure class="content-fig">
+  <img src="${OG_IMAGE_URL}" alt="PawVortex dog food calculator showing daily calories, cups, and meals for a dog" width="1200" height="630" loading="lazy" decoding="async">
+  <figcaption>PawVortex dog food calculator — daily calories, cups, grams, meals, treats, and water, with every step shown and every source cited.</figcaption>
+</figure>
 
 <section class="content card" aria-labelledby="calories-h">
   <h2 id="calories-h">Dog calorie calculator: how many calories should your dog eat?</h2>

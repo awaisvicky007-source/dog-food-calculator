@@ -185,21 +185,33 @@ body {
   font-weight: 700;
 }
 
-/* ---------- Hero image (keyword-alt hero, reuses OG asset) ---------- */
-.hero-img {
+/* ---------- Supporting figure (keyword-alt image, below the calculator) ---------- */
+.content-fig {
+  margin: 0 0 24px;
+  padding: 0;
+  text-align: center;
+}
+.content-fig img {
   display: block;
   width: 100%;
-  max-width: 960px;
+  max-width: 720px;
   height: auto;
-  margin: 24px auto 0;
+  margin: 0 auto;
   border-radius: 12px;
   box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
   aspect-ratio: 1200 / 630;
   background: var(--pv-amber-soft);
 }
+.content-fig figcaption {
+  max-width: 720px;
+  margin: 10px auto 0;
+  padding: 0 12px;
+  font-size: 13px;
+  line-height: 1.5;
+  color: var(--pv-ink-soft);
+}
 @media (max-width: 700px) {
-  .hero-img {
-    margin-top: 16px;
+  .content-fig img {
     border-radius: 8px;
     box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
   }
@@ -919,6 +931,7 @@ details.more[open] > *:not(summary) { margin-top: 14px; }
   main > .grid,
   main > #compare,
   main > .content,
+  main > .content-fig,
   .pv-toast-host {
     display: none !important;
   }
